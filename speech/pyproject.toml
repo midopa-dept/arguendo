@@ -1,0 +1,12 @@
+[project]
+name = "arguendo-speech"
+version = "0.1.0"
+description = "면접 답변 녹음에서 속도·멈춤·음높이를 재는 도구"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "faster-whisper>=1.1",
+    "praat-parselmouth>=0.4.5",
+    "numpy>=2.0",
+    "pillow>=13.0.0",
+    "av>=19.0.2",
+]

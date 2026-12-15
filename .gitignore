@@ -1,0 +1,8 @@
+# 내 기록은 올리지 않는다
+notes/
+*.m4a
+*.wav
+*.mp3
+*.mp4
+*.mov
+.claude/
